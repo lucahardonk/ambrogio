@@ -11,7 +11,7 @@ My first robotics project: a tracked differential-drive toy robot that I strippe
 
 ## 📚 Contents
 
-- [Purpose](#purpose)
+- [Project Description](#project-description)
 - [How it works](#operation)
 - [Technology and engineering decisions](#technology)
 - [Project structure](#structure)
@@ -22,7 +22,7 @@ My first robotics project: a tracked differential-drive toy robot that I strippe
 - [Authors and contributions](#authors)
 - [Future work](#future)
 
-<a id="purpose"></a>
+<a id="project-description"></a>
 ## 🎯 Project Description
 
 Ambrogio started life as a tracked toy chassis. I removed **all** the original electronics and replaced them with my own microcontroller, motor driver and sensors. It became a small rover that explores a room without hitting walls or falling down the stairs.
